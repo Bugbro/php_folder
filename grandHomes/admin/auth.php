@@ -1,0 +1,1 @@
+<?php session_start(); if(!isset($_SESSION['ADMIN_LOGIN'])){ header('Location: login.php'); exit; } require_once '../config/config.php'; ?>

@@ -1,0 +1,1 @@
+<?php include VIEW_PATH.'/partials/header.php'; ?><h1><?= $blog['title']; ?></h1><?php include VIEW_PATH.'/partials/footer.php'; ?>

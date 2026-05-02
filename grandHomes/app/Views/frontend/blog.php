@@ -1,0 +1,1 @@
+<?php include VIEW_PATH.'/partials/header.php'; foreach($blogs as $item){ echo '<h3>'.$item['title'].'</h3>'; } include VIEW_PATH.'/partials/footer.php'; ?>

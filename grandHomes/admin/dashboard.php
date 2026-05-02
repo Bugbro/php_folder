@@ -1,0 +1,1 @@
+<?php include 'partials/header.php'; $pdo=$GLOBALS['pdo']; ?><h1>Dashboard</h1><p>Sites: <?= $pdo->query("SELECT COUNT(*) FROM site_instances")->fetchColumn(); ?></p><p>Content Rows: <?= $pdo->query("SELECT COUNT(*) FROM page_content")->fetchColumn(); ?></p><?php include 'partials/footer.php'; ?>

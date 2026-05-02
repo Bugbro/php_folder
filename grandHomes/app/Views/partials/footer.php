@@ -1,0 +1,1 @@
+<footer class='main-footer'><div class='container'><p><?= $settings['footer_desc'] ?? ''; ?></p></div></footer></body></html>

@@ -1,0 +1,14 @@
+FINAL MERGED PRO VERSION
+
+This merged package contains all chunk files combined.
+
+Recommended next production upgrades:
+1. Replace default admin credentials immediately.
+2. Add CSRF tokens on admin forms.
+3. Add file/image upload manager.
+4. Add update/edit CRUD forms (current starter mostly insert/delete).
+5. Improve frontend UI theme per client branding.
+6. Enable HTTPS canonical in SeoHelper.
+7. Add .env style config if desired.
+
+This is now the single master source package.
